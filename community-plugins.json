@@ -25800,5 +25800,12 @@
     "author": "Rafaël Jafferal",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Color property lists and formula properties in Bases.",
     "repo": "rafjaf/obsidian-colored-bases-properties"
+  },
+  {
+    "id": "thoughtlint",
+    "name": "ThoughtLint",
+    "author": "Anish Das",
+    "description": "Scores Markdown notes 0–100 and flags weak claims, missing conclusions, vague language, and incomplete action plans. Runs locally with no API key required.",
+    "repo": "anish632/thoughtlint-obsidian"
   }
 ]
